@@ -1,3 +1,9 @@
+KELOMPOK 1 DATABASE
+NAMA KELOMPOK : - ARZIZAH DWIYANTI DASOPANG
+                - BILQIS RIF'AT SAFAA
+                - DIMAS RAMADHAN
+
+
 # TOKO-SEDERHANA-project-mini
 Toko Sederhana Database (DDL Documentation)
 
